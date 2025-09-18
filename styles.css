@@ -1,0 +1,424 @@
+body {
+  font-family: "Courier New", Courier, monospace;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  margin: 20px;
+}
+p {
+  max-width: 800px; /* Adjust the width as needed */
+  margin: 20px auto;
+  text-align: center;
+  padding: 10px 20px; /* Add some padding for better readability */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between; /* Aligns items horizontally with space between them */
+  align-items: center; /* Aligns items vertically in the center */
+  padding: 10px;
+  background-color: #181616;
+  color: white;
+  height: 40px;
+  position: relative; /* added/ensure this is present */
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  padding-left: 0; /* remove large left padding so it can be positioned */
+}
+
+.header .logo {
+  font-size: 1.5em;
+  padding-bottom: 30px;
+}
+
+
+
+.nav {
+  padding-top: 25px;
+}
+
+.header .nav {
+  display: flex;
+  gap: 15px; /* Adds space between navigation items */
+  padding-top: 25px;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  padding-right: 25px;
+}
+
+li {
+  float: left;
+}
+
+li a,
+.dropbtn {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li.dropdown {
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {
+  background-color: #c9c2c2;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.signUpBtn {
+  display: flex;
+  justify-content: center;  /* horizontal */
+  align-items: center;      /* vertical */
+  padding-right: 25px;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+button {
+  background-color: black;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 10px;
+  cursor: pointer;
+}
+#buynow {
+  display: block;
+  margin: 20px auto 120px; /* extra bottom margin so footer doesn't cover it */
+  position: relative;
+  z-index: 2;
+}
+
+.full-width {
+  width: 35%;
+  resize: none;
+}
+
+.textarea-container {
+  position: relative;
+  width: 100%;
+}
+
+.char-count {
+  position: absolute;
+  bottom: 10px;
+  left: 32%;
+  font-size: 12px;
+  font-weight: bold;
+  color: #292727;
+
+  border-radius: 3px;
+}
+
+select {
+  padding: 10px;
+  margin: 10px;
+  width: 15%;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px;
+  padding-top: 70px;
+  
+}
+
+.question-group{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 10px;
+  padding-top: 70px;
+}
+
+footer {
+  background-color: #181616;
+  color: white;
+  text-align: center;
+  padding: 6px 8px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  min-height: 32px;;
+}
+
+
+/* Contact form (table layout) styles */
+.contact-table {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  box-sizing: border-box;
+}
+
+.contact-table th,
+.contact-table td {
+  padding: 10px 12px;
+  vertical-align: top;
+  box-sizing: border-box;
+}
+
+.contact-table th {
+  text-align: left;
+  width: 30%;
+  font-weight: 600;
+  color: #222;
+  padding-top: 14px;
+}
+
+.contact-table td {
+  width: 70%;
+}
+
+.contact-table input[type="text"],
+.contact-table input[type="email"],
+.contact-table textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 16px;
+  background: white;
+  color: #222;
+}
+
+.contact-table textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* override global .full-width for contact form so textarea is full width */
+.contact-table .full-width {
+  width: 100%;
+}
+
+/* char count positioning for table layout */
+.contact-table .char-count {
+  position: static;
+  margin-top: 6px;
+  font-size: 12px;
+  color: #555;
+}
+
+/* submit button cell and button */
+.contact-table .submit-cell {
+  text-align: center;
+  padding-top: 16px;
+}
+
+.contact-table .submit-btn {
+  background-color: black;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Media query for mobile devices */
+@media only screen and (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start; /* Align items to the start on smaller screens */
+    height: auto; /* Allow height to adjust based on content */
+  }
+  .header .logo {
+    padding-bottom: 10px; /* Reduce padding for smaller screens */
+  }
+  .header .nav {
+    padding-top: 10px; /* Reduce padding for smaller screens */
+    flex-direction: column; /* Stack navigation items vertically */
+    gap: 10px; /* Add space between stacked items */
+  }
+  ul {
+    padding-right: 0; /* Remove right padding for smaller screens */
+  }
+  .signUpBtn {
+    padding-right: 0; /* Remove right padding for smaller screens */
+  }
+  li {
+    float: none; /* Stack list items vertically */
+  }
+  li a, .dropbtn {
+    padding: 10px; /* Adjust padding for smaller screens */
+  }
+  .dropdown-content {
+    position: static; /* Change position to static for better stacking */
+  }
+
+  .contact-table,
+  .contact-table tbody,
+  .contact-table tr,
+  .contact-table th,
+  .contact-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .contact-table th {
+    padding-top: 10px;
+    padding-bottom: 4px;
+    width: 100%;
+  }
+
+  .contact-table td {
+    padding-bottom: 12px;
+  }
+
+  .contact-table .submit-cell {
+    padding-bottom: 24px;
+  }
+
+   footer {
+    position: static;
+    padding: 6px 8px;
+    min-height: 0;
+  }
+} 
+
+
+/* Replace the existing media query for tablets */
+@media screen and (max-width: 768px) {
+    .header {
+        height: auto;
+        padding: 12px 16px;
+    }
+
+    .hamburger {
+        display: block;
+        position: absolute;
+        right: 16px;
+        top: 12px;
+        z-index: 500;
+    }
+
+    
+    .header .nav {
+        display: block; 
+        position: fixed;
+        top: 0;
+        right: 0;
+        height: 100%;
+        width: 280px;
+        max-width: 85%;
+        background-color: #181616;
+        transform: translateX(100%);
+        transition: transform 0.28s ease;
+        z-index: 490;
+        padding-top: 64px; 
+        box-shadow: -8px 0 16px rgba(0,0,0,0.3);
+        overflow-y: auto;
+    }
+
+    /* visible state */
+    .header .nav.active {
+        transform: translateX(0);
+    }
+
+    /* nav list stacked inside sidebar */
+    .nav ul {
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+     .nav .dropdown-content a {
+        color: white;
+    }
+
+
+    .nav li {
+        width: 100%;
+        float: none;
+        text-align: left;
+        border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+
+    li a, .dropbtn {
+        display: block;
+        padding: 14px 18px;
+        color: white;
+    }
+
+    /* dropdowns on mobile are click-to-open inside sidebar */
+    .dropdown-content {
+        position: static;
+        display: none;
+        background-color: #222;
+        margin: 0;
+        box-shadow: none;
+    }
+
+    .dropdown.active .dropdown-content {
+        display: block;
+    }
+
+  
+    body.nav-open {
+        overflow: hidden; /* prevent body scroll when sidebar open */
+    }
+
+     footer {
+    position: static;
+    padding: 6px 8px;
+    min-height: 0;
+  }
+}
+
+

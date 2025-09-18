@@ -1,0 +1,219 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Perrotta Performance</title>
+	<meta name="description" content="">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	
+	<link rel="stylesheet" href="styles.css" >
+  	
+  </head>
+  <body>
+   <header>
+      <div class="header">
+        <div class="logo">Perrotta Performance</div>
+        <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu" aria-expanded="false" role="button">&#9776;</div>
+        <nav class="nav" aria-hidden="true">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+              <a href="javascript:void(0)" class="dropbtn">Coaching</a>
+              <div class="dropdown-content">
+                <a href="consult.html">Consultation</a>
+                <a href="oneOnone.html">1 On 1 Coaching</a>
+              </div>
+            </li>
+            <li><a href="aboutUs.html">About Us</a></li>
+            <li><a href="contactUs.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    
+    </header>
+<div class= "question-group">
+<form>
+
+<h2>About You:</h2> 
+<table>
+<tr>
+<td><label>Full Name:</label></td>
+<td><input type="text" name="fname"></td>
+</tr>
+
+<tr>
+    <td><label>Age:</label></td>
+    <td><input type="text" name="age"></td>
+</tr>
+
+<tr>
+    <td><label>Gender:</label></td>
+    <td><input type="text" name="gender"></td>
+</tr>
+
+<tr>
+    <td><label>Location:</label></td>
+    <td><input type="text" name="location"></td>
+</tr>
+<tr>
+    <td><label>Occupation:</label></td>
+    <td><input type="text" name="occupation"></td>
+</tr>
+<tr>
+    <td><label>How did you hear about me?:</label></td>
+    <td><input type="text" name="hearAbout"></td>
+</tr>
+
+</table>
+
+<p>What are your primary fitness goals? (Check all that apply)</p>
+<input type="checkbox" name="goals" value="Lose Weight"> Lose Weight<br>
+<input type="checkbox" name="goals" value="Gain Muscle"> Gain Muscle<br>    
+<input type="checkbox" name="goals" value="Increase Strength"> Increase Strength<br>
+<input type="checkbox" name="goals" value="Increase Endurance"> Increase Endurance<br>
+<input type="checkbox" name="goals" value="Body Toning"> Body Toning/Sculpting<br>
+<input type="checkbox" name="goals" value="General Health and Wellness"> General Health and Wellness<br>
+
+<br>
+
+  How long have you been actively training?<select name="subject" id="subject">
+    <option value="" selected="selected">Choose One</option>
+    <option value="volvo">Less than 6 months</option>
+    <option value="saab">6-12 months</option>
+    <option value="mercedes">1-2 years</option>
+    <option value="audi">2-5 years</option>
+    <option value="audi">5+ years</option>
+  </select>
+
+<br>
+
+
+On a scale of 1-10 (1 being not at all important and 10 being extremely important), 
+how important is achieving your fitness goals to you?<select name="subject" id="subject1">
+    <option value="" selected="selected">Choose One</option>
+    <option value="volvo">1</option>
+    <option value="saab">2</option>
+    <option value="mercedes">3</option>
+    <option value="audi">4</option>
+    <option value="audi">5</option>
+    <option value="audi">6</option>
+    <option value="audi">7</option>
+    <option value="audi">8</option>
+    <option value="audi">9</option>
+    <option value="audi">10</option>
+  </select>
+
+<br>
+
+
+<label>What is your biggest obstacle to achieving your fitness goals?</label><br>
+
+<div class="textarea-container">
+  <textarea id="obstacle" class="full-width" style="height: 192px" maxlength="100"></textarea>
+  <div class="char-count" id="obstacle-count">0/100</div>
+</div>
+<br>
+
+
+<label>What is your biggest fitness-related accomplishment to date?</label><br>
+
+<div class="textarea-container">
+  <textarea id="accomplishment" class="full-width" style="height: 192px" maxlength="100"></textarea>
+  <div class="char-count" id="accomplishment-count">0/100</div>
+</div>
+<br>
+
+<p>Your Current Lifestyle:</p>
+
+<label>Describe your typical daily diet:</label><br>
+<div class="textarea-container">
+  <textarea id="diet" class="full-width" style="height: 192px" maxlength="100"></textarea>
+  <div class="char-count" id="diet-count">0/100</div>
+</div>
+<br>
+
+<label>Do you have any dietary restrictions or allergies?</label><br>
+<div class="textarea-container">
+  <textarea id="restrictions" class="full-width" style="height: 192px" maxlength="100"></textarea>
+  <div class="char-count" id="restrictions-count">0/100</div>
+</div>
+
+<label>Do you smoke?</label>
+<input type="radio" name="smoke" value="yes"> Yes
+<input type="radio" name="smoke" value="no"> No<br><br>
+<label>Do you drink alcohol?</label> 
+<input type="radio" name="drink" value="yes"> Yes
+<input type="radio" name="drink" value="no"> No<br><br>
+
+<label>If Yes, how often?</label><br>
+<div class="textarea-container">
+  <textarea id="alcohol" class="full-width" style="height: 192px" maxlength="100"></textarea>
+  <div class="char-count" id="alcohol-count">0/100</div>
+</div>
+
+<p>Your Training Experience:</p>
+
+<label>Are there any exercises you dislike or cannot do due to injury or other reasons?</label><br>
+<div class="textarea-container">
+  <textarea id="exercises" class="full-width" style="height: 192px" maxlength="100"></textarea>
+  <div class="char-count" id="exercises-count">0/100</div>
+</div>
+<br>
+<label>Do you have access to a gym or fitness equipment? </label> <br>
+<input type="radio" name="gym" value="yes"> Yes 
+<input type="radio" name="gym" value="no"> No<br><br>
+
+How many days per week are you realistically able to dedicate to training?
+<select name="subject" id="subject2">
+    <option value="" selected="selected">Choose One</option>
+    <option value="volvo">1</option>
+    <option value="saab">2</option>
+    <option value="mercedes">3</option>
+    <option value="audi">4</option>
+    <option value="audi">5</option>
+    <option value="audi">6</option>
+    <option value="audi">7</option>
+  </select>
+
+<br>
+
+How long are you typically able to train for each session?
+<select name="subject" id="subject3">
+    <option value="" selected="selected">Choose One</option>
+    <option value="volvo">30 minutes</option>
+    <option value="saab">45 minutes</option>
+    <option value="mercedes">1 hour</option>
+    <option value="audi">1.5 hours</option>
+    <option value="audi">2 hours</option>
+  </select>
+
+<br>
+
+<p>Medical Information:</p>
+
+<label>Do you have any pre-existing medical conditions or injuries?</label><br>
+<div class="textarea-container">
+  <textarea id="conditions" class="full-width" style="height: 192px" maxlength="100"></textarea>
+  <div class="char-count" id="conditions-count">0/100</div>
+</div>
+<br>
+<label>Are you currently taking any medications?</label><br>
+<div class="textarea-container">
+  <textarea id="medications" class="full-width" style="height: 192px" maxlength="100"></textarea>
+  <div class="char-count" id="medications-count">0/100</div>
+</div>
+<br>
+<label>Have you been cleared by a doctor to participate in a fitness program? (If not, please consult your doctor before starting any new exercise routine.)</label><br>
+<input type="radio" name="doctor" value="yes"> Yes
+<input type="radio" name="doctor" value="no"> No<br><br>
+<button type="button">Submit</button> <br> <br>
+</form>
+</div>
+
+<p>Thank you for completing this questionnaire. I look forward to working with you! <br><br>
+    Perrotta Performance
+</p> 
+ <script src="script.js"></script>
+ </body>
+  </html>

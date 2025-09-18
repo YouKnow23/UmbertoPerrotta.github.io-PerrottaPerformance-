@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" >
+    <title>Perrotta Performance</title>
+    <meta name="description" content="" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+
+    <link rel="stylesheet" href="styles.css" >
+  </head>
+  <body>
+    <header>
+      <div class="header">
+        <div class="logo">Perrotta Performance</div>
+        <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu" aria-expanded="false" role="button">&#9776;</div>
+        <nav class="nav" aria-hidden="true">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+              <a href="javascript:void(0)" class="dropbtn">Coaching</a>
+              <div class="dropdown-content">
+                <a href="consult.html">Consultation</a>
+                <a href="oneOnone.html">1 On 1 Coaching</a>
+              </div>
+            </li>
+            <li><a href="aboutUs.html">About Us</a></li>
+            <li><a href="contactUs.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    
+    </header>
+    <main>
+      <h1>Welcome to Perrotta Performance</h1>
+      <p>Your journey to peak performance starts here.</p>
+      <p>We offer personalized coaching and expert advice to help you achieve your fitness goals.</p>
+      <img src="workoutimg.jpg" alt="Personal Training Coaching" style="width:100%;max-width:600px">
+      <div class="signUpBtn">
+      <button type="button"  onclick="window.location.href='question.html'">  
+        Sign Up for Coaching
+      </button>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2025 Perrotta  Performance. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

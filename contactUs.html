@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" >
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" >
+    <title>Perrotta Performance</title>
+    <meta name="description" content="" >
+    <meta name="viewport" content="width=device-width, initial-scale=1" >
+    <link rel="stylesheet" href="styles.css" >
+  </head>
+  <body>
+    <header>
+      <div class="header">
+        <div class="logo">Perrotta Performance</div>
+        <div class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu" aria-expanded="false" role="button">&#9776;</div>
+        <nav class="nav" aria-hidden="true">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li class="dropdown">
+              <a href="javascript:void(0)" class="dropbtn">Coaching</a>
+              <div class="dropdown-content">
+                <a href="consult.html">Consultation</a>
+                <a href="oneOnone.html">1 On 1 Coaching</a>
+              </div>
+            </li>
+            <li><a href="aboutUs.html">About Us</a></li>
+            <li><a href="contactUs.html">Contact Us</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <h1>Contact Us</h1>
+      <p>If you have questions or would like to learn more, use the form below.</p>
+
+      <form class="contact-form"  method="post" novalidate>
+        <table class="contact-table" role="presentation">
+          <tr>
+            <th><label for="firstName">First name</label></th>
+            <td><input id="firstName" name="firstName" type="text" required ></td>
+          </tr>
+
+          <tr>
+            <th><label for="lastName">Last name</label></th>
+            <td><input id="lastName" name="lastName" type="text" required ></td>
+          </tr>
+
+          <tr>
+            <th><label for="email">Email</label></th>
+            <td><input id="email" name="email" type="email" required ></td>
+          </tr>
+
+          <tr>
+            <th><label for="question">Question</label></th>
+            <td>
+              <textarea id="question" name="question" rows="6" maxlength="1000" class="full-width" required></textarea>
+              <div class="char-count" aria-live="polite" id="question-count">0/1000</div>
+            </td>
+          </tr>
+
+          <tr>
+            <td colspan="2" class="submit-cell">
+              <button type="submit" id="submitContact" class="submit-btn">Submit</button>
+            </td>
+          </tr>
+        </table>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Perrotta Performance. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
